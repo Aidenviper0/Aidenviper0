@@ -12,6 +12,6 @@ I’m a student who loves exploring AI, technology, and gaming. I enjoy gaming a
 - **Repository:** https://github.com/Aidenviper0/videovault-downloads
 - **Direct APK Download:** [⬇️ Download VideoVault APK](https://github.com/Aidenviper0/videovault-downloads/releases/latest/download/VideoVault-Customer.apk)
 
-### 2. uShield Lite — Universal Android Ad Blocker (`v2.2`)
+### 2. uShield Lite — Universal Android Ad Blocker (`v2.3`)
 - **Repository:** https://github.com/Aidenviper0/ushield-lite-downloads
 - **Direct APK Download:** [⬇️ Download uShield Lite APK](https://github.com/Aidenviper0/ushield-lite-downloads/releases/latest/download/uShield-Lite.apk)
